@@ -1,6 +1,6 @@
 PASOS PARA ADMINISTRADORES
-Deben de saber que el super usuario con identificador U01 y contraseña admin123 es el usuario ya registrado con todos los accesos.
-Para ingresar con otro usuario es necesario que ya tengan uno registrado que empiece con "U0X" y con su respectiva contraseña.   
+Deben de saber que el super usuario con identificador U001 y contraseña admin123 es el usuario ya registrado con todos los accesos.
+Para ingresar con otro usuario es necesario que ya tengan uno registrado que empiece con "U00X" y con su respectiva contraseña.   
 Aquí se les deja el como deben de ingresar al momento de ejecutar el software.   
 ![image](https://github.com/gaelmaldonado867/Evidencia/assets/81605535/223c83db-08d5-40a1-89f9-0718a158a5e2)   
 Los administradores tendrán el siguiente menú: 
